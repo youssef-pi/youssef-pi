@@ -1,4 +1,4 @@
-<h2 align="center">🚀 RECHERCHE STAGE — À PARTIR DU 1er JUILLET</h2>
+<h2 align="center">🚀 RECHERCHE D'ALTERNANCE</h2>
 <p align="center">🎯 Support IT · Helpdesk · Systèmes & Réseaux · Parc informatique · Poste de travail</p>
 
 <p align="center">
@@ -15,9 +15,6 @@
 🔐 Intéressé par la cybersécurité et les labs pratiques (réseau, AD, durcissement)
 </p>
 
-<p align="center">
-🔎 <b>Stage recherché</b> à partir du <b>1er juillet</b> — <b>mobilité : pas de préférence</b>
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Helpdesk-Interm%C3%A9diaire-2ea44f?style=for-the-badge" />
@@ -47,28 +44,28 @@ je monte des environnements, je configure, je durcis, et je documente.
 
 - 🎯 Postes ciblés : **Technicien support informatique**, **Technicien helpdesk**, **Assistant technicien systèmes et réseaux**, **Technicien parc informatique**, **Technicien poste de travail**
 - 🧪 Centres d’intérêt : **Active Directory**, **réseau (Cisco)**, **diagnostic**, **durcissement (SSH/pare-feu)**, **labs cybersécurité**
-- 📅 Disponibilité : **à partir du 1er juillet**
+- 📅 Disponibilité : immédiate  
 
 ---
 
 ## 🧠 Compétences (stack)
 
-### 🧰 Support / Systèmes
+###  Support / Systèmes
 - Windows Server (bases d’admin, rôles, services)
 - Linux (administration, services, logs)
 - Kali Linux (outillage orienté sécurité / réseau)
 
-### 🌐 Réseaux & cybersécurité (labs)
+###  Réseaux & cybersécurité (labs)
 - Cisco (Packet Tracer : switching/routage)
 - Nmap (découverte réseau, ports/services)
 - Wireshark (analyse trafic)
 - Metasploit (mise en situation sur machine vulnérable)
 
-### 🖥️ Virtualisation
+###  Virtualisation
 - VMware
 - VirtualBox
 
-### 🧩 Programmation & Scripting
+###  Programmation & Scripting
 - HTML, CSS, JavaScript
 - SQL
 - PHP
@@ -77,7 +74,7 @@ je monte des environnements, je configure, je durcis, et je documente.
 
 ## ⭐ Projets (portfolio)
 
-### 1) 🧰 GLPI — Déploiement et gestion d’une plateforme ITSM
+### 1)  GLPI — Déploiement et gestion d’une plateforme ITSM
 - Installation complète de **GLPI** sur Linux avec **Apache, MySQL, phpMyAdmin**
 - Configuration : base de données, permissions, interface web
 - Mise en place d’une gestion avancée des tickets (catégories, modèles, règles d’attribution)
@@ -86,14 +83,14 @@ je monte des environnements, je configure, je durcis, et je documente.
 - Tech : `Linux` `Apache` `MySQL` `GLPI`
 - 🔗 Lien : [{URL_GLPI}](https://github.com/youssef-pi/glpi-itsm-lab)
 
-### 2) 🔐 SecureShell Lab — Mise en place et durcissement d’un serveur SSH
+### 2)  SecureShell Lab — Mise en place et durcissement d’un serveur SSH
 - Auth par clés RSA, désactivation du mot de passe, changement de port, restriction utilisateurs
 - Pare-feu **UFW** + **Fail2ban** contre tentatives répétées
 - Tests SCP/SFTP, alias de connexion, tests d’accès non autorisé + analyse logs
 - Tech : `Linux` `OpenSSH` `UFW` `Fail2ban`
 - 🔗 Lien : [{URL_SSH_LAB}](https://github.com/youssef-pi/ssh-hardening-lab)
 
-### 3) 🪟 Windows Lab — Déploiement d’un Active Directory (AD DS, DNS, GPO)
+### 3)  Windows Lab — Déploiement d’un Active Directory (AD DS, DNS, GPO)
 - Mise en place d’un contrôleur de domaine (**AD DS** + **DNS**)
 - Création domaine, OU, utilisateurs + jonction d’un poste client
 - GPO : règles de sécurité (plages horaires, déconnexion auto, etc.)
@@ -101,14 +98,14 @@ je monte des environnements, je configure, je durcis, et je documente.
 - Tech : `Windows Server` `AD DS` `DNS` `GPO`
 - 🔗 Lien : [{URL_AD_LAB}](https://github.com/youssef-pi/active-directory-lab)
 
-### 4) 🌐 Cisco Packet Tracer — Infrastructure réseau (Switching, Routage, DHCP, DNS)
+### 4)  Cisco Packet Tracer — Infrastructure réseau (Switching, Routage, DHCP, DNS)
 - Réseau multi‑LAN avec switchs/routeur Cisco
 - Serveur **DHCP** (attribution IP), **DNS** (résolution), serveur web
 - Validation communication inter‑réseaux
 - Tech : `Cisco` `Switching` `Routing` `DHCP` `DNS`
 - 🔗 Lien : [{URL_CISCO_LAB}](https://github.com/youssef-pi/cisco-network-lab)
 
-### 5) 🧪 CyberLab — Environnement d’analyse réseau (VMware, Kali, Metasploitable2)
+### 5)  CyberLab — Environnement d’analyse réseau (VMware, Kali, Metasploitable2)
 - Lab virtuel isolé pour analyser réseau + machine vulnérable
 - Scans **Nmap** (services, scripts NSE)
 - Analyse trafic **Wireshark** pour observer échanges et comportements pendant les scans
@@ -128,4 +125,3 @@ je monte des environnements, je configure, je durcis, et je documente.
 - LinkedIn : https://linkedin.com/in/youssef-mansouri-a8189a265
 - Email : ymansouri.pro@gmail.com
 
-> “Apprendre, pratiquer, documenter — et progresser chaque jour.”
